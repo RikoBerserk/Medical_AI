@@ -160,10 +160,7 @@ for index, row in df.iterrows():
         exist_ok=True,
     )
 
-    # -----------------------------------------------------
-    # Se già preprocessato, non rifarlo
-    # -----------------------------------------------------
-
+    
     if final_path.exists() and not args.overwrite:
 
         try:
