@@ -1,0 +1,1671 @@
+W1111 18:56:54.213000 665768 torch/distributed/run.py:793] 
+W1111 18:56:54.213000 665768 torch/distributed/run.py:793] *****************************************
+W1111 18:56:54.213000 665768 torch/distributed/run.py:793] Setting OMP_NUM_THREADS environment variable for each process to be 1 in default, to avoid your system being overloaded, please further tune the variable for optimal performance in your application as needed. 
+W1111 18:56:54.213000 665768 torch/distributed/run.py:793] *****************************************
+INFO:fid_2-5d_ct:[INFO] Running process on cuda:0 of total 4 ranks.
+INFO:fid_2-5d_ct:Real dataset root: results/eval_standardized_181x217x181/real
+INFO:fid_2-5d_ct:Synth dataset root: results/eval_standardized_181x217x181/maisi_pretrained
+INFO:fid_2-5d_ct:enable_center_slices_ratio: 0.4
+INFO:fid_2-5d_ct:enable_center_slices: True
+INFO:fid_2-5d_ct:enable_padding: True
+INFO:fid_2-5d_ct:enable_center_cropping: True
+INFO:fid_2-5d_ct:enable_resampling_spacing: None
+INFO:fid_2-5d_ct:enable_resampling: False
+INFO:fid_2-5d_ct:ignore_existing: False
+Using cache found in /home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main
+INFO:fid_2-5d_ct:[INFO] Running process on cuda:3 of total 4 ranks.
+INFO:fid_2-5d_ct:[INFO] Running process on cuda:2 of total 4 ranks.
+INFO:fid_2-5d_ct:[INFO] Running process on cuda:1 of total 4 ranks.
+Using cache found in /home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main
+/home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main/radimagenet_models/models/resnet.py:153: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(cached_file))
+Using cache found in /home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main
+Using cache found in /home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main
+/home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main/radimagenet_models/models/resnet.py:153: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(cached_file))
+/home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main/radimagenet_models/models/resnet.py:153: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(cached_file))
+/home/ubuntu/.cache/torch/hub/Warvito_radimagenet-models_main/radimagenet_models/models/resnet.py:153: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(cached_file))
+INFO:fid_2-5d_ct:center_slices_ratio: 0.4
+/mnt/data/home-ubuntu/work/Palmisano/Medical_AI/.venv-nv-generate-ctmr/lib/python3.11/site-packages/monai/utils/deprecate_utils.py:321: FutureWarning: monai.transforms.spatial.dictionary Orientationd.__init__:labels: Current default value of argument `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` was changed in version None from `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` to `labels=None`. Default value changed to None meaning that the transform now uses the 'space' of a meta-tensor, if applicable, to determine appropriate axis labels.
+  warn_deprecated(argname, msg, warning_category)
+/mnt/data/home-ubuntu/work/Palmisano/Medical_AI/.venv-nv-generate-ctmr/lib/python3.11/site-packages/monai/utils/deprecate_utils.py:321: FutureWarning: monai.transforms.spatial.dictionary Orientationd.__init__:labels: Current default value of argument `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` was changed in version None from `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` to `labels=None`. Default value changed to None meaning that the transform now uses the 'space' of a meta-tensor, if applicable, to determine appropriate axis labels.
+  warn_deprecated(argname, msg, warning_category)
+/mnt/data/home-ubuntu/work/Palmisano/Medical_AI/.venv-nv-generate-ctmr/lib/python3.11/site-packages/monai/utils/deprecate_utils.py:321: FutureWarning: monai.transforms.spatial.dictionary Orientationd.__init__:labels: Current default value of argument `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` was changed in version None from `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` to `labels=None`. Default value changed to None meaning that the transform now uses the 'space' of a meta-tensor, if applicable, to determine appropriate axis labels.
+  warn_deprecated(argname, msg, warning_category)
+/mnt/data/home-ubuntu/work/Palmisano/Medical_AI/.venv-nv-generate-ctmr/lib/python3.11/site-packages/monai/utils/deprecate_utils.py:321: FutureWarning: monai.transforms.spatial.dictionary Orientationd.__init__:labels: Current default value of argument `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` was changed in version None from `labels=(('L', 'R'), ('P', 'A'), ('I', 'S'))` to `labels=None`. Default value changed to None meaning that the transform now uses the 'space' of a meta-tensor, if applicable, to determine appropriate axis labels.
+  warn_deprecated(argname, msg, warning_category)
+INFO:fid_2-5d_ct:[Rank 2] Real data 1/50: results/eval_standardized_181x217x181/real/real_002.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 1/50: results/eval_standardized_181x217x181/real/real_003.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 2/50: results/eval_standardized_181x217x181/real/real_007.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 3/50: results/eval_standardized_181x217x181/real/real_011.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 4/50: results/eval_standardized_181x217x181/real/real_015.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 1/51: results/eval_standardized_181x217x181/real/real_000.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 2/50: results/eval_standardized_181x217x181/real/real_006.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 3/50: results/eval_standardized_181x217x181/real/real_010.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 2/51: results/eval_standardized_181x217x181/real/real_004.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 5/50: results/eval_standardized_181x217x181/real/real_019.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 3/51: results/eval_standardized_181x217x181/real/real_008.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 4/50: results/eval_standardized_181x217x181/real/real_014.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 4/51: results/eval_standardized_181x217x181/real/real_012.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 6/50: results/eval_standardized_181x217x181/real/real_023.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 5/51: results/eval_standardized_181x217x181/real/real_016.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 6/51: results/eval_standardized_181x217x181/real/real_020.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 5/50: results/eval_standardized_181x217x181/real/real_018.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 6/50: results/eval_standardized_181x217x181/real/real_022.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 7/50: results/eval_standardized_181x217x181/real/real_027.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 7/50: results/eval_standardized_181x217x181/real/real_026.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 8/50: results/eval_standardized_181x217x181/real/real_031.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 8/50: results/eval_standardized_181x217x181/real/real_030.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 7/51: results/eval_standardized_181x217x181/real/real_024.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 9/50: results/eval_standardized_181x217x181/real/real_034.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 9/50: results/eval_standardized_181x217x181/real/real_035.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 8/51: results/eval_standardized_181x217x181/real/real_028.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 9/51: results/eval_standardized_181x217x181/real/real_032.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 10/51: results/eval_standardized_181x217x181/real/real_036.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 1/51: results/eval_standardized_181x217x181/real/real_001.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 11/51: results/eval_standardized_181x217x181/real/real_040.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 10/50: results/eval_standardized_181x217x181/real/real_039.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 12/51: results/eval_standardized_181x217x181/real/real_044.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 10/50: results/eval_standardized_181x217x181/real/real_038.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 11/50: results/eval_standardized_181x217x181/real/real_043.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 12/50: results/eval_standardized_181x217x181/real/real_047.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 13/51: results/eval_standardized_181x217x181/real/real_048.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 13/50: results/eval_standardized_181x217x181/real/real_051.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 14/50: results/eval_standardized_181x217x181/real/real_055.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 15/50: results/eval_standardized_181x217x181/real/real_059.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 11/50: results/eval_standardized_181x217x181/real/real_042.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 2/51: results/eval_standardized_181x217x181/real/real_005.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 12/50: results/eval_standardized_181x217x181/real/real_046.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 3/51: results/eval_standardized_181x217x181/real/real_009.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 4/51: results/eval_standardized_181x217x181/real/real_013.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 13/50: results/eval_standardized_181x217x181/real/real_050.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 5/51: results/eval_standardized_181x217x181/real/real_017.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 6/51: results/eval_standardized_181x217x181/real/real_021.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 16/50: results/eval_standardized_181x217x181/real/real_063.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 14/51: results/eval_standardized_181x217x181/real/real_052.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 15/51: results/eval_standardized_181x217x181/real/real_056.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 7/51: results/eval_standardized_181x217x181/real/real_025.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 17/50: results/eval_standardized_181x217x181/real/real_067.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 16/51: results/eval_standardized_181x217x181/real/real_060.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 18/50: results/eval_standardized_181x217x181/real/real_071.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 14/50: results/eval_standardized_181x217x181/real/real_054.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 17/51: results/eval_standardized_181x217x181/real/real_064.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 19/50: results/eval_standardized_181x217x181/real/real_075.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 15/50: results/eval_standardized_181x217x181/real/real_058.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 18/51: results/eval_standardized_181x217x181/real/real_068.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 16/50: results/eval_standardized_181x217x181/real/real_062.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 20/50: results/eval_standardized_181x217x181/real/real_079.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 21/50: results/eval_standardized_181x217x181/real/real_083.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 17/50: results/eval_standardized_181x217x181/real/real_066.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 19/51: results/eval_standardized_181x217x181/real/real_072.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 18/50: results/eval_standardized_181x217x181/real/real_070.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 22/50: results/eval_standardized_181x217x181/real/real_087.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 8/51: results/eval_standardized_181x217x181/real/real_029.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 19/50: results/eval_standardized_181x217x181/real/real_074.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 9/51: results/eval_standardized_181x217x181/real/real_033.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 10/51: results/eval_standardized_181x217x181/real/real_037.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 11/51: results/eval_standardized_181x217x181/real/real_041.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 20/51: results/eval_standardized_181x217x181/real/real_076.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 12/51: results/eval_standardized_181x217x181/real/real_045.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 21/51: results/eval_standardized_181x217x181/real/real_080.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 13/51: results/eval_standardized_181x217x181/real/real_049.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 22/51: results/eval_standardized_181x217x181/real/real_084.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 23/51: results/eval_standardized_181x217x181/real/real_088.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 20/50: results/eval_standardized_181x217x181/real/real_078.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 24/51: results/eval_standardized_181x217x181/real/real_092.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 21/50: results/eval_standardized_181x217x181/real/real_082.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 22/50: results/eval_standardized_181x217x181/real/real_086.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 23/50: results/eval_standardized_181x217x181/real/real_091.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 24/50: results/eval_standardized_181x217x181/real/real_095.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 23/50: results/eval_standardized_181x217x181/real/real_090.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 25/50: results/eval_standardized_181x217x181/real/real_099.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 24/50: results/eval_standardized_181x217x181/real/real_094.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 25/51: results/eval_standardized_181x217x181/real/real_096.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 26/50: results/eval_standardized_181x217x181/real/real_103.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 27/50: results/eval_standardized_181x217x181/real/real_107.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 28/50: results/eval_standardized_181x217x181/real/real_111.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 26/51: results/eval_standardized_181x217x181/real/real_100.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 27/51: results/eval_standardized_181x217x181/real/real_104.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 25/50: results/eval_standardized_181x217x181/real/real_098.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 28/51: results/eval_standardized_181x217x181/real/real_108.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 14/51: results/eval_standardized_181x217x181/real/real_053.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 26/50: results/eval_standardized_181x217x181/real/real_102.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 29/51: results/eval_standardized_181x217x181/real/real_112.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 15/51: results/eval_standardized_181x217x181/real/real_057.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 27/50: results/eval_standardized_181x217x181/real/real_106.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 16/51: results/eval_standardized_181x217x181/real/real_061.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 30/51: results/eval_standardized_181x217x181/real/real_116.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 29/50: results/eval_standardized_181x217x181/real/real_115.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 28/50: results/eval_standardized_181x217x181/real/real_110.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 17/51: results/eval_standardized_181x217x181/real/real_065.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 30/50: results/eval_standardized_181x217x181/real/real_119.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 18/51: results/eval_standardized_181x217x181/real/real_069.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 31/50: results/eval_standardized_181x217x181/real/real_123.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 19/51: results/eval_standardized_181x217x181/real/real_073.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 29/50: results/eval_standardized_181x217x181/real/real_114.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 32/50: results/eval_standardized_181x217x181/real/real_127.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 30/50: results/eval_standardized_181x217x181/real/real_118.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 33/50: results/eval_standardized_181x217x181/real/real_131.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 34/50: results/eval_standardized_181x217x181/real/real_135.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 35/50: results/eval_standardized_181x217x181/real/real_139.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 31/50: results/eval_standardized_181x217x181/real/real_122.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 31/51: results/eval_standardized_181x217x181/real/real_120.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 32/50: results/eval_standardized_181x217x181/real/real_126.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 32/51: results/eval_standardized_181x217x181/real/real_124.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 33/50: results/eval_standardized_181x217x181/real/real_130.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 33/51: results/eval_standardized_181x217x181/real/real_128.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 34/50: results/eval_standardized_181x217x181/real/real_134.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 20/51: results/eval_standardized_181x217x181/real/real_077.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 35/50: results/eval_standardized_181x217x181/real/real_138.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 21/51: results/eval_standardized_181x217x181/real/real_081.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 36/50: results/eval_standardized_181x217x181/real/real_142.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 22/51: results/eval_standardized_181x217x181/real/real_085.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 34/51: results/eval_standardized_181x217x181/real/real_132.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 23/51: results/eval_standardized_181x217x181/real/real_089.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 35/51: results/eval_standardized_181x217x181/real/real_136.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 36/51: results/eval_standardized_181x217x181/real/real_140.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 24/51: results/eval_standardized_181x217x181/real/real_093.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 36/50: results/eval_standardized_181x217x181/real/real_143.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 25/51: results/eval_standardized_181x217x181/real/real_097.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 37/50: results/eval_standardized_181x217x181/real/real_147.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 38/50: results/eval_standardized_181x217x181/real/real_151.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 39/50: results/eval_standardized_181x217x181/real/real_155.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 40/50: results/eval_standardized_181x217x181/real/real_159.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 37/50: results/eval_standardized_181x217x181/real/real_146.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 37/51: results/eval_standardized_181x217x181/real/real_144.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 41/50: results/eval_standardized_181x217x181/real/real_163.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 38/51: results/eval_standardized_181x217x181/real/real_148.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 38/50: results/eval_standardized_181x217x181/real/real_150.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 39/50: results/eval_standardized_181x217x181/real/real_154.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 40/50: results/eval_standardized_181x217x181/real/real_158.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 39/51: results/eval_standardized_181x217x181/real/real_152.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 41/50: results/eval_standardized_181x217x181/real/real_162.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 42/50: results/eval_standardized_181x217x181/real/real_166.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 40/51: results/eval_standardized_181x217x181/real/real_156.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 26/51: results/eval_standardized_181x217x181/real/real_101.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 27/51: results/eval_standardized_181x217x181/real/real_105.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 41/51: results/eval_standardized_181x217x181/real/real_160.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 42/51: results/eval_standardized_181x217x181/real/real_164.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 28/51: results/eval_standardized_181x217x181/real/real_109.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 29/51: results/eval_standardized_181x217x181/real/real_113.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 30/51: results/eval_standardized_181x217x181/real/real_117.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 31/51: results/eval_standardized_181x217x181/real/real_121.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 42/50: results/eval_standardized_181x217x181/real/real_167.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 43/50: results/eval_standardized_181x217x181/real/real_171.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 43/51: results/eval_standardized_181x217x181/real/real_168.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 44/51: results/eval_standardized_181x217x181/real/real_172.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 44/50: results/eval_standardized_181x217x181/real/real_175.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 45/50: results/eval_standardized_181x217x181/real/real_179.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 46/50: results/eval_standardized_181x217x181/real/real_183.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 45/51: results/eval_standardized_181x217x181/real/real_176.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 43/50: results/eval_standardized_181x217x181/real/real_170.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 32/51: results/eval_standardized_181x217x181/real/real_125.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 44/50: results/eval_standardized_181x217x181/real/real_174.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 45/50: results/eval_standardized_181x217x181/real/real_178.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 47/50: results/eval_standardized_181x217x181/real/real_187.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 33/51: results/eval_standardized_181x217x181/real/real_129.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 46/50: results/eval_standardized_181x217x181/real/real_182.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 46/51: results/eval_standardized_181x217x181/real/real_180.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 47/50: results/eval_standardized_181x217x181/real/real_186.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 34/51: results/eval_standardized_181x217x181/real/real_133.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 48/50: results/eval_standardized_181x217x181/real/real_190.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 35/51: results/eval_standardized_181x217x181/real/real_137.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 36/51: results/eval_standardized_181x217x181/real/real_141.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 37/51: results/eval_standardized_181x217x181/real/real_145.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 48/50: results/eval_standardized_181x217x181/real/real_191.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 47/51: results/eval_standardized_181x217x181/real/real_184.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 49/50: results/eval_standardized_181x217x181/real/real_195.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 48/51: results/eval_standardized_181x217x181/real/real_188.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Real data 50/50: results/eval_standardized_181x217x181/real/real_199.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 49/51: results/eval_standardized_181x217x181/real/real_192.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 50/51: results/eval_standardized_181x217x181/real/real_196.nii.gz
+INFO:fid_2-5d_ct:[Rank 2] Real data 49/50: results/eval_standardized_181x217x181/real/real_194.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 38/51: results/eval_standardized_181x217x181/real/real_149.nii.gz
+INFO:fid_2-5d_ct:[Rank 0] Real data 51/51: results/eval_standardized_181x217x181/real/real_200.nii.gz
+INFO:fid_2-5d_ct:Real feature shapes: torch.Size([3600, 2048]), torch.Size([3600, 2048]), torch.Size([4300, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Real data 50/50: results/eval_standardized_181x217x181/real/real_198.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 39/51: results/eval_standardized_181x217x181/real/real_153.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 40/51: results/eval_standardized_181x217x181/real/real_157.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 41/51: results/eval_standardized_181x217x181/real/real_161.nii.gz
+INFO:fid_2-5d_ct:Real feature shapes: torch.Size([3672, 2048]), torch.Size([3672, 2048]), torch.Size([4386, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Real data 42/51: results/eval_standardized_181x217x181/real/real_165.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 43/51: results/eval_standardized_181x217x181/real/real_169.nii.gz
+INFO:fid_2-5d_ct:Real feature shapes: torch.Size([3600, 2048]), torch.Size([3600, 2048]), torch.Size([4300, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Real data 44/51: results/eval_standardized_181x217x181/real/real_173.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 45/51: results/eval_standardized_181x217x181/real/real_177.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 46/51: results/eval_standardized_181x217x181/real/real_181.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 47/51: results/eval_standardized_181x217x181/real/real_185.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 48/51: results/eval_standardized_181x217x181/real/real_189.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 49/51: results/eval_standardized_181x217x181/real/real_193.nii.gz
+INFO:fid_2-5d_ct:[Rank 1] Real data 50/51: results/eval_standardized_181x217x181/real/real_197.nii.gz
+INFO:fid_2-5d_ct:[Rank 3] Synth data 1/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_003.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:[Rank 0] Synth data 1/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_000.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Real data 51/51: results/eval_standardized_181x217x181/real/real_201.nii.gz
+INFO:fid_2-5d_ct:Real feature shapes: torch.Size([3672, 2048]), torch.Size([3672, 2048]), torch.Size([4386, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 1/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_002.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 2/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_004.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 2/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_007.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:[Rank 0] Synth data 3/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_008.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 4/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_012.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 3/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_011.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 5/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_016.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 4/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_015.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 5/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_019.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 2/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_006.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 6/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_023.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 1/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_001.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:[Rank 0] Synth data 6/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_020.nii.gz
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 3/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_010.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 7/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_027.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 4/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_014.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 7/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_024.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 5/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_018.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 8/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_028.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 8/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_031.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 6/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_022.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 9/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_035.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 7/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_026.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:[Rank 0] Synth data 9/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_032.nii.gz
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 10/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_039.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 8/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_030.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 11/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_043.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 10/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_036.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 9/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_034.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 12/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_047.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 10/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_038.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 11/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_040.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 11/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_042.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 13/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_051.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 12/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_046.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 14/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_055.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 13/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_050.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 12/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_044.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 13/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_048.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 14/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_054.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 15/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_059.nii.gz
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 2/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_005.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 14/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_052.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 3/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_009.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 4/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_013.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 5/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_017.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 15/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_058.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 6/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_021.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 16/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_063.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 16/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_062.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:[Rank 0] Synth data 15/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_056.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 7/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_025.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 17/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_067.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 17/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_066.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 16/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_060.nii.gz
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 18/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_071.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 17/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_064.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 19/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_075.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 18/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_070.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 8/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_029.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 20/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_079.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 19/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_074.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 18/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_068.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 9/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_033.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 20/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_078.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 19/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_072.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 21/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_083.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 10/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_037.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 11/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_041.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 20/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_076.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 12/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_045.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 22/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_087.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 21/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_080.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 23/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_091.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 21/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_082.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 13/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_049.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 24/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_095.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 22/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_084.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 22/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_086.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 14/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_053.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 25/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_099.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 23/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_088.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 23/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_090.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 15/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_057.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 24/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_094.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 26/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_103.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 24/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_092.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 16/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_061.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 25/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_098.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 17/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_065.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 25/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_096.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 27/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_107.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 18/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_069.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 26/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_102.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 26/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_100.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 19/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_073.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 28/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_111.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 29/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_115.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 27/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_104.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 20/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_077.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 30/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_119.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 28/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_108.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 31/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_123.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 29/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_112.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 27/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_106.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 21/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_081.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 32/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_127.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 30/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_116.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 28/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_110.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 31/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_120.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 22/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_085.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 29/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_114.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 32/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_124.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 33/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_131.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 30/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_118.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 23/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_089.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 31/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_122.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 34/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_135.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 33/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_128.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 32/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_126.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 35/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_139.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 24/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_093.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 34/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_132.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 25/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_097.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 35/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_136.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 36/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_143.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 36/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_140.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 37/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_147.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 37/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_144.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 38/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_151.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 26/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_101.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:[Rank 0] Synth data 38/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_148.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 27/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_105.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 33/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_130.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 34/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_134.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 28/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_109.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 39/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_152.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 39/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_155.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 35/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_138.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 29/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_113.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 40/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_156.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 40/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_159.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 30/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_117.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 36/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_142.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 41/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_163.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 41/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_160.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 31/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_121.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 37/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_146.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 42/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_167.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 42/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_164.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 43/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_171.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 38/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_150.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 43/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_168.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 32/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_125.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 44/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_172.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 44/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_175.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 33/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_129.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 39/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_154.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 40/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_158.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 34/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_133.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 41/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_162.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 35/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_137.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 42/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_166.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 36/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_141.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 45/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_176.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 43/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_170.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 37/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_145.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 46/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_180.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 44/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_174.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 47/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_184.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 45/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_179.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 46/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_183.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 48/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_188.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 45/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_178.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 1] Synth data 38/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_149.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 3] Synth data 47/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_187.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 49/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_192.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 46/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_182.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 39/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_153.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 48/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_191.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 0] Synth data 50/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_196.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 40/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_157.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 49/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_195.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 41/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_161.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 3] Synth data 50/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_199.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 47/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_186.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 42/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_165.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 0] Synth data 51/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_200.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 48/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_190.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 43/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_169.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:[Rank 2] Synth data 49/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_194.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:Synth feature shapes: torch.Size([3600, 2048]), torch.Size([3600, 2048]), torch.Size([4300, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:Synth feature shapes: torch.Size([3672, 2048]), torch.Size([3672, 2048]), torch.Size([4386, 2048])
+INFO:fid_2-5d_ct:[Rank 2] Synth data 50/50: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_198.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 44/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_173.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:Synth feature shapes: torch.Size([3600, 2048]), torch.Size([3600, 2048]), torch.Size([4300, 2048])
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 45/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_177.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 46/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_181.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 47/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_185.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 48/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_189.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 49/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_193.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 50/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_197.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:[Rank 1] Synth data 51/51: results/eval_standardized_181x217x181/maisi_pretrained/maisi_pretrained_201.nii.gz
+INFO:fid_2-5d_ct:image shape: (1, 1, 181, 217, 181)
+INFO:fid_2-5d_ct:center_slices: True, ratio: 0.4
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:norm2d: False
+INFO:fid_2-5d_ct:feats shapes: torch.Size([72, 2048]), torch.Size([72, 2048]), torch.Size([86, 2048])
+INFO:fid_2-5d_ct:Synth feature shapes: torch.Size([3672, 2048]), torch.Size([3672, 2048]), torch.Size([4386, 2048])
+INFO:fid_2-5d_ct:Final Real shapes: torch.Size([14544, 2048]), torch.Size([14544, 2048]), torch.Size([17372, 2048])
+INFO:fid_2-5d_ct:Final Synth shapes: torch.Size([14544, 2048]), torch.Size([14544, 2048]), torch.Size([17372, 2048])
+INFO:fid_2-5d_ct:Computing FID for: results/quality_metrics/comparison/fid_features/real | results/quality_metrics/comparison/fid_features/maisi_pretrained
+/mnt/data/home-ubuntu/work/Palmisano/Medical_AI/.venv-nv-generate-ctmr/lib/python3.11/site-packages/monai/metrics/fid.py:85: LinAlgWarning: Matrix is singular. The result might be inaccurate or the array might not have a square root.
+  scipy_res, _ = scipy.linalg.sqrtm(input_data.detach().cpu().numpy().astype(np.float64), disp=False)
+INFO:fid_2-5d_ct:FID XY: 1.2239851665509685
+INFO:fid_2-5d_ct:FID YZ: 1.7289965174505202
+INFO:fid_2-5d_ct:FID ZX: 3.005640068695458
+INFO:fid_2-5d_ct:FID Avg: 1.986207250898982

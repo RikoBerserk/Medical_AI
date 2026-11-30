@@ -1,0 +1,62 @@
+{
+    "batch_size": 1,
+    "checkpoint_dir": "/mnt/data/Palmisano/Medical_AI/results/flowlet",
+    "compile": false,
+    "condition_embedding_dim": 512,
+    "condition_vars": [
+        "Age"
+    ],
+    "csv_filter_col": null,
+    "csv_filter_value": null,
+    "data_folder": null,
+    "detail_loss_weight": 1,
+    "device": "cuda",
+    "early_stop_patience": 10,
+    "epochs": 50,
+    "flow_type": "rectified",
+    "generate_after_train": false,
+    "generation_conditions": [
+        "age=45",
+        "age=75"
+    ],
+    "generation_output_dir": "generated_samples",
+    "grad_clip_norm": 1.0,
+    "lll_loss_weight": 1,
+    "lr": 2e-06,
+    "metadata_csv": "/mnt/data/Palmisano/datasets/OpenNeuro_T1/metadata/openneuro_catalog_preprocessed.csv",
+    "model_input_size": [
+        112,
+        112,
+        112
+    ],
+    "num_flow_steps": 100,
+    "num_synthetic": 10,
+    "num_workers": 4,
+    "require_conditions": true,
+    "resume_from_checkpoint": "/mnt/data/Palmisano/Medical_AI/results/flowlet/FlowLet_ADNI_171_50ep_randomsplit/fmw_finetune_clean.pth",
+    "run_name": "FlowLet_OpenNeuro_finetune_clean",
+    "save_size": [
+        91,
+        109,
+        91
+    ],
+    "seed": 42,
+    "unet_attention_res": "4,8",
+    "unet_channel_mult": "1,2,4,8",
+    "unet_disable_cross_attn": false,
+    "unet_dropout": 0.1,
+    "unet_model_channels": 128,
+    "unet_norm_num_groups": 32,
+    "unet_num_head_channels": -1,
+    "unet_num_heads": 8,
+    "unet_num_res_blocks": 2,
+    "use_checkpointing": true,
+    "use_xformers": true,
+    "val_split": 0.2,
+    "viz_every": 1,
+    "vp_beta_max": 20.0,
+    "vp_beta_min": 0.1,
+    "wandb": false,
+    "wandb_entity": null,
+    "wandb_project": "FlowLet_training"
+}
