@@ -28,7 +28,6 @@ data/
 # GENERATED RESULTS
 # ============================================================
 
-results/
 outputs/
 output/
 inference_test/
@@ -88,3 +87,12 @@ Thumbs.db
 # Temporary benchmark configs
 *_tmp.json
 tmp_*.json
+finetune_hc/*
+
+!finetune_hc/checkpoints/
+finetune_hc/checkpoints/*
+!finetune_hc/checkpoints/.gitkeep
+
+!finetune_hc/embeddings/
+finetune_hc/embeddings/*
+!finetune_hc/embeddings/.gitkeep
