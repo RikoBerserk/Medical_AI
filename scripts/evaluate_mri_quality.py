@@ -510,7 +510,7 @@ def main():
     parser.add_argument(
         "--seed",
         type=int,
-        default=42,
+        default=87,
     )
 
     args = parser.parse_args()
