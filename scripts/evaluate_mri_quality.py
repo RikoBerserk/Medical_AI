@@ -501,7 +501,7 @@ def main():
     parser.add_argument(
         "--num_pairs",
         type=int,
-        default=100,
+        default=1000,
         help=(
             "Number of random pairs used for MS-SSIM."
         ),
