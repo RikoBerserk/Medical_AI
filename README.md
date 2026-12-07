@@ -61,7 +61,7 @@ Medical_AI/
 │   └── NV-Generate-CTMR/       # Codice upstream NVIDIA
 ├── scripts/                    # Script di valutazione e utilità del progetto
 ├── results/                    # Output, MRI standardizzate, metriche e log (locali)
-├── outputs/                    # Output di generazione (se utilizzati)
+├── outputs/                    # Output di generazione 
 ├── .venv-flowlet/              # Ambiente Python locale 
 └── .venv-nv-generate-ctmr/     # Ambiente Python locale 
 ```
