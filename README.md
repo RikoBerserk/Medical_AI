@@ -66,7 +66,6 @@ Medical_AI/
 └── .venv-nv-generate-ctmr/     # Ambiente Python locale 
 ```
 
-La presenza dei repository sotto `external/` dipende da come è stato clonato il progetto: se queste cartelle non sono incluse nel download, aggiungerle separatamente seguendo le istruzioni qui sotto.
 
 ## Installazione
 
