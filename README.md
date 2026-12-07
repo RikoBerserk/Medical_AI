@@ -137,7 +137,7 @@ Configurare il percorso del CSV, le dimensioni, il tipo di flow e il checkpoint.
 
 ### C. Fine-tuning di MAISI-v2 / NV-Generate-CTMR
 
-Nella tesi è stata adattata la **diffusion U-Net** della variante `rflow-mr-brain` al training set di **805 MRI T1 skull-stripped** (200 epoche, learning rate `1e-5`, batch locale 32 su quattro H100). Il **VAE preaddestrato non è stato riaddestrato**: è stato impiegato per creare gli embedding latenti necessari al fine-tuning.
+Nella tesi è stata utilizzata la variante `rflow-mr-brain` con training set di **805 MRI T1 skull-stripped** (200 epoche, learning rate `1e-5`, batch locale 32 su quattro H100). Il **VAE preaddestrato non è stato riaddestrato**: è stato impiegato per creare gli embedding latenti necessari al fine-tuning.
 
 **1. Scaricare i checkpoint NVIDIA**, se non già presenti. Dalla radice di `Medical_AI`:
 
