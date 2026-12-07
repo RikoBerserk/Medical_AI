@@ -87,7 +87,7 @@ git clone https://github.com/sisinflab/FlowLet.git external/FlowLet
 git clone https://github.com/NVIDIA-Medtech/NV-Generate-CTMR.git external/NV-Generate-CTMR
 ```
 
-> Prima del clone, verificare che le cartelle non siano già presenti, per evitare conflitti. I modelli mantengono le rispettive licenze e condizioni d'uso.
+> Prima del clone, verificare che le cartelle non siano già presenti, per evitare conflitti. 
 
 ### 3. Creare gli ambienti Python
 
@@ -104,8 +104,7 @@ uv pip install --python .venv-nv-generate-ctmr/bin/python \
   -r external/NV-Generate-CTMR/requirements.txt
 ```
 
-**Attenzione:** controllare il nome e la posizione effettivi dei file `requirements.txt` nella revisione upstream scaricata. Per PyTorch/CUDA e MONAI potrebbe essere necessario seguire le istruzioni specifiche dei due progetti; non si garantisce che una singola installazione sia compatibile con tutte le versioni.
-
+**Attenzione:** controllare il nome e la posizione effettivi dei file `requirements.txt` nella revisione upstream scaricata. 
 ## Esecuzione del codice
 
 I comandi seguenti sono esempi riproducibili della pipeline, **da adattare ai percorsi locali e ai checkpoint disponibili**. Non sono inclusi i dati medici né tutti i checkpoint nelle istruzioni.
@@ -120,7 +119,7 @@ FilePath
 /path/to/validation/mri_0002.nii.gz
 ```
 
-Per l'addestramento di FlowLet, usare un catalogo e le condizioni previste dalla configurazione scelta. Nella tesi è stata impiegata una configurazione adattata a dati privi di metadati demografici.
+Per l'addestramento di FlowLet, usare un catalogo e le condizioni previste dalla configurazione scelta. 
 
 ### B. Addestramento di FlowLet
 
@@ -152,11 +151,11 @@ python -m scripts.download_model_data \
 
 Il modello preaddestrato utilizza il checkpoint `diff_unet_3d_rflow-mr-brain_v1.pt`; il fine-tuning sperimentale impiega invece un checkpoint distinto ottenuto sul training set. Per avviare le generazioni utilizzare gli script di inferenza e i file di configurazione della **revisione NVIDIA installata**, impostando la modalità MRI T1 skull-stripped, i passi e il seed desiderati. Sono necessari anche i pesi del VAE compatibile.
 
-Se sono presenti gli script sperimentali `scripts/generate_maisi_pretrained_202_lowmem.py` e le relative dipendenze nella checkout locale, un esempio di prova a **30 passi** è:
+Un esempio di prova a **30 passi** è:
 
 ```bash
 # Eseguire dalla directory external/NV-Generate-CTMR
-CUDA_VISIBLE_DEVICES=0 python -m scripts.generate_maisi_pretrained_202_lowmem \
+CUDA_VISIBLE_DEVICES=0 python -m scripts.generate_maisi_pretrained_202 \
   --checkpoint models/diff_unet_3d_rflow-mr-brain_v1.pt \
   --output ../../results/maisi_pretrained_steps30_raw \
   --start 0 --end 1 \
