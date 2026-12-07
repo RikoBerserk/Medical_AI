@@ -16,7 +16,7 @@ L'analisi considera la preparazione dei dataset, l'addestramento di FlowLet, il 
 1. Predisporre pipeline per elaborare volumi MRI cerebrali in formato NIfTI (`.nii`/`.nii.gz`).
 2. Configurare e confrontare **FlowLet** e **MAISI-v2**, includendo la versione NVIDIA preaddestrata e quella sottoposta a fine-tuning.
 3. Generare campioni sintetici a diversi numeri di passi di inferenza, mantenendo un insieme reale di riferimento comune.
-4. Quantificare le differenze con **MMD** (*Maximum Mean Discrepancy*), **MS-SSIM** e una **FID 2.5D** calcolata sui tre orientamenti anatomici.
+4. Quantificare le differenze con **MMD**, **MS-SSIM** e una **FID 2.5D** calcolata sui tre orientamenti anatomici.
 5. Confrontare tempi di generazione e memoria GPU, evidenziando i compromessi tra qualità ed efficienza computazionale.
 
 ## Approccio sperimentale
@@ -31,7 +31,7 @@ Sono state considerate le seguenti configurazioni di inferenza:
 | MAISI-v2 preaddestrato | 30 |
 | MAISI-v2 fine-tuned | 10, 30, 50 |
 
-Le immagini sintetiche sono state standardizzate geometricamente per il confronto con il validation set. Per il calcolo della MMD², i volumi sono normalizzati nell'intervallo `[0, 1]` e ridimensionati a `32 × 32 × 32` voxel. Il parametro di larghezza `λ` del kernel RBF viene stimato mediante *median heuristic*. Poiché valori di `λ` diversi possono influenzare la comparabilità, i risultati vanno interpretati tenendo conto di questa limitazione.
+Le immagini sintetiche sono state standardizzate geometricamente per il confronto con il validation set. Per il calcolo della MMD, i volumi sono normalizzati nell'intervallo `[0, 1]` e ridimensionati a `32 × 32 × 32` voxel. Il parametro di larghezza `λ` del kernel RBF viene stimato mediante *median heuristic*. Poiché valori di `λ` diversi possono influenzare la comparabilità, i risultati vanno interpretati tenendo conto di questa limitazione.
 
 **Nota sui dati:** il dataset clinico e i checkpoint addestrati non sono necessariamente distribuiti con il codice. Il loro utilizzo è soggetto alle rispettive autorizzazioni e licenze. La suddivisione del dataset principale è stata effettuata a livello di acquisizione, poiché non erano disponibili identificativi dei pazienti; non è stato utilizzato un test set indipendente.
 
