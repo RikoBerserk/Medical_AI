@@ -31,7 +31,7 @@ Sono state considerate le seguenti configurazioni di inferenza:
 | MAISI-v2 preaddestrato | 30 |
 | MAISI-v2 fine-tuned | 10, 30, 50 |
 
-Le immagini sintetiche sono state standardizzate geometricamente per il confronto con il validation set. Per il calcolo della MMD, i volumi sono normalizzati nell'intervallo `[0, 1]` e ridimensionati a `32 × 32 × 32` voxel. Il parametro di larghezza `λ` del kernel RBF viene stimato mediante *median heuristic*. Poiché valori di `λ` diversi possono influenzare la comparabilità, i risultati vanno interpretati tenendo conto di questa limitazione.
+Le immagini sintetiche sono state standardizzate geometricamente per il confronto con il validation set. Per il calcolo della MMD, i volumi sono normalizzati nell'intervallo `[0, 1]` e ridimensionati a `32 × 32 × 32` voxel. 
 
 **Nota sui dati:** il dataset clinico e i checkpoint addestrati non sono necessariamente distribuiti con il codice. Il loro utilizzo è soggetto alle rispettive autorizzazioni e licenze. La suddivisione del dataset principale è stata effettuata a livello di acquisizione, poiché non erano disponibili identificativi dei pazienti; non è stato utilizzato un test set indipendente.
 
