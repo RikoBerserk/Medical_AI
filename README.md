@@ -42,7 +42,7 @@ Le immagini sintetiche sono state standardizzate geometricamente per il confront
 | Linguaggio | **Python 3.11**; shell Bash per l'esecuzione degli esperimenti |
 | Deep learning | **PyTorch**, **MONAI**, torchvision, xFormers |
 | MRI e analisi numerica | **NiBabel**, NumPy, SciPy, pandas |
-| Metriche | **pytorch-msssim**, MONAI (FID), PyTorch (MMD² con kernel RBF) |
+| Metriche | **pytorch-msssim**, MONAI (FID), PyTorch (MMD con kernel RBF) |
 | Trasformate wavelet | **PyWavelets** |
 | Preprocessing preliminare | **ANTs**, **FSL** (su dataset selezionati) |
 | Ambienti e modello | **uv**, Hugging Face Hub |
