@@ -16,7 +16,7 @@ L'analisi considera la preparazione dei dataset, l'addestramento di FlowLet, il 
 1. Predisporre pipeline per elaborare volumi MRI cerebrali in formato NIfTI (`.nii`/`.nii.gz`).
 2. Configurare e confrontare **FlowLet** e **MAISI-v2**, includendo la versione NVIDIA preaddestrata e quella sottoposta a fine-tuning.
 3. Generare campioni sintetici a diversi numeri di passi di inferenza, mantenendo un insieme reale di riferimento comune.
-4. Quantificare le differenze con **MMD²** (*Maximum Mean Discrepancy* al quadrato), **MS-SSIM** e una **FID 2.5D** calcolata sui tre orientamenti anatomici.
+4. Quantificare le differenze con **MMD** (*Maximum Mean Discrepancy*), **MS-SSIM** e una **FID 2.5D** calcolata sui tre orientamenti anatomici.
 5. Confrontare tempi di generazione e memoria GPU, evidenziando i compromessi tra qualità ed efficienza computazionale.
 
 ## Approccio sperimentale
