@@ -133,7 +133,7 @@ cd external/FlowLet
 python scripts/train.py --help
 ```
 
-Configurare il percorso del CSV, le dimensioni, il tipo di flow, il checkpoint e gli eventuali parametri DDP utilizzando i file di configurazione o il launcher della versione installata. Non utilizzare direttamente configurazioni di altri esperimenti senza verificarne le dimensioni e le opzioni.
+Configurare il percorso del CSV, le dimensioni, il tipo di flow e il checkpoint.
 
 ### C. Fine-tuning di MAISI-v2 / NV-Generate-CTMR
 
