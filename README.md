@@ -52,7 +52,7 @@ Le versioni effettive delle dipendenze devono essere compatibili con gli script 
 
 ## Struttura del progetto
 
-La struttura di lavoro adottata negli esperimenti comprende le seguenti directory (alcune possono essere locali e non presenti nel repository GitHub):
+La struttura di lavoro adottata negli esperimenti comprende le seguenti directory:
 
 ```text
 Medical_AI/
