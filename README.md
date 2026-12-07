@@ -62,8 +62,8 @@ Medical_AI/
 ├── scripts/                    # Script di valutazione e utilità del progetto
 ├── results/                    # Output, MRI standardizzate, metriche e log (locali)
 ├── outputs/                    # Output di generazione (se utilizzati)
-├── .venv-flowlet/              # Ambiente Python locale (non versionare)
-└── .venv-nv-generate-ctmr/     # Ambiente Python locale (non versionare)
+├── .venv-flowlet/              # Ambiente Python locale 
+└── .venv-nv-generate-ctmr/     # Ambiente Python locale 
 ```
 
 La presenza dei repository sotto `external/` dipende da come è stato clonato il progetto: se queste cartelle non sono incluse nel download, aggiungerle separatamente seguendo le istruzioni qui sotto.
